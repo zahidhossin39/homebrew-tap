@@ -1,6 +1,6 @@
 cask "skyshot" do
-  version "1.7.0"
-  sha256 "91614acdf401261b17692cbfbaa857c47a8a59cccf208a372151da323598b4f8"
+  version "1.7.1"
+  sha256 "7294e41103c6fc4ccc94203d7249cc7868dfab7faadf29814344b42767e92a00"
 
   url "https://github.com/zahidhossin39/SkyShot/releases/download/v#{version}/Sky.Shot_#{version}_universal.dmg"
   name "Sky Shot"
